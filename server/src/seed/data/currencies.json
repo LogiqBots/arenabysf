@@ -1,0 +1,66 @@
+[
+ {
+  "code": "AED",
+  "symbol": "د.إ",
+  "name": "UAE Dirham",
+  "rate": 0.044,
+  "stripe_ok": 1,
+  "is_active": 1
+ },
+ {
+  "code": "AUD",
+  "symbol": "A$",
+  "name": "Australian Dollar",
+  "rate": 0.0185,
+  "stripe_ok": 1,
+  "is_active": 1
+ },
+ {
+  "code": "CAD",
+  "symbol": "C$",
+  "name": "Canadian Dollar",
+  "rate": 0.0165,
+  "stripe_ok": 1,
+  "is_active": 1
+ },
+ {
+  "code": "EUR",
+  "symbol": "€",
+  "name": "Euro",
+  "rate": 0.011,
+  "stripe_ok": 1,
+  "is_active": 1
+ },
+ {
+  "code": "GBP",
+  "symbol": "£",
+  "name": "British Pound",
+  "rate": 0.0095,
+  "stripe_ok": 1,
+  "is_active": 1
+ },
+ {
+  "code": "INR",
+  "symbol": "₹",
+  "name": "Indian Rupee",
+  "rate": 1.0,
+  "stripe_ok": 1,
+  "is_active": 1
+ },
+ {
+  "code": "SGD",
+  "symbol": "S$",
+  "name": "Singapore Dollar",
+  "rate": 0.016,
+  "stripe_ok": 1,
+  "is_active": 1
+ },
+ {
+  "code": "USD",
+  "symbol": "$",
+  "name": "US Dollar",
+  "rate": 0.012,
+  "stripe_ok": 1,
+  "is_active": 1
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Showmanship Jackets",
+  "slug": "showmanship-jackets",
+  "description": "Hand-embellished showmanship jackets with crystal and stone work for the show ring — standard sizes XS–3XL or made to your measurements, shipped worldwide.",
+  "icon": "🧥",
+  "image_url": "assets/img/site/category-showmanship-jackets.webp",
+  "sort_order": 1
+ },
+ {
+  "name": "Western Show Shirts",
+  "slug": "western-show-shirts",
+  "description": "Rhinestone western show shirts for horsemanship, western pleasure and rail classes — standard sizes or made to your measurements, shipped worldwide.",
+  "icon": "👚",
+  "image_url": "assets/img/site/category-western-show-shirts.webp",
+  "sort_order": 2
+ },
+ {
+  "name": "Horsemanship Jackets",
+  "slug": "horsemanship-jackets",
+  "description": "Crystal-embellished horsemanship jackets for western pleasure and horsemanship classes, in standard sizes or made to your measurements.",
+  "icon": "🐎",
+  "image_url": "assets/img/site/category-horsemanship-jackets.webp",
+  "sort_order": 3
+ },
+ {
+  "name": "Show Shirts with Pad",
+  "slug": "show-shirts-with-pad",
+  "description": "Western show shirts with shoulder pads for a sharp silhouette.",
+  "icon": "🛡️",
+  "image_url": "",
+  "sort_order": 4
+ },
+ {
+  "name": "Vest & Shirt Sets",
+  "slug": "vest-shirt-sets",
+  "description": "Coordinated western show vest and shirt sets.",
+  "icon": "🎽",
+  "image_url": "",
+  "sort_order": 5
+ },
+ {
+  "name": "Jacket + Pant Combo Sets",
+  "slug": "jacket-pant-sets",
+  "description": "Matching show outfits with coordinated stone work from collar to hem — a complete look for showmanship and horsemanship, made to order.",
+  "icon": "👖",
+  "image_url": "assets/img/site/category-jacket-pant-sets.webp",
+  "sort_order": 6
+ }
+]

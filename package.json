@@ -1,0 +1,37 @@
+{
+  "name": "arena-by-sf",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ARENA by SF \u2014 MERN storefront (MongoDB, Express, React + Vite, Node) with admin panel and SEO pre-rendering",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "vite build client",
+    "start": "node server.js",
+    "seed": "node server/src/seed/seed.js",
+    "dev:server": "node --watch server.js",
+    "dev:client": "vite client",
+    "seed:reset": "node server/src/seed/seed.js --reset"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "bcryptjs": "^3.0.3",
+    "compression": "^1.8.2",
+    "connect-mongo": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "express-session": "^1.19.0",
+    "helmet": "^9.0.0",
+    "mongoose": "^9.13.6",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.8",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.8",
+    "sharp": "^0.35.6",
+    "vite": "^6.4.6"
+  }
+}

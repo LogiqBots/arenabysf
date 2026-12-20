@@ -1,0 +1,28 @@
+{
+  "_about": "Which image goes where. Each value is a local path, a Google Drive share link or a bare Drive file ID - includes/image.php imageUrl() accepts all three.",
+  "drive_folder": "https://drive.google.com/drive/folders/1SvDFpD_EkskZ-tpdUt-QdrRkVwsXbhq7",
+  "hero": [
+    "assets/img/site/hero-01.webp"
+  ],
+  "categories": {
+    "showmanship-jackets": "assets/img/site/category-showmanship-jackets.webp",
+    "western-show-shirts": "assets/img/site/category-western-show-shirts.webp",
+    "horsemanship-jackets": "assets/img/site/category-horsemanship-jackets.webp",
+    "jacket-pant-sets": "assets/img/site/category-jacket-pant-sets.webp"
+  },
+  "workshop": [
+    "assets/img/site/workshop-01.webp",
+    "assets/img/site/workshop-02.webp",
+    "assets/img/site/workshop-03.webp"
+  ],
+  "instagram_grid": [
+    "assets/img/products/white-showmanship-jacket-with-black-crystal-stallion-1.webp",
+    "assets/img/products/purple-show-shirt-and-pant-set-with-mesh-sleeves-1.webp",
+    "assets/img/products/black-showmanship-jacket-with-blue-crystal-feathers-1.webp",
+    "assets/img/products/red-and-black-crystal-swirl-showmanship-jacket-1.webp",
+    "assets/img/products/cobalt-blue-western-show-shirt-with-silver-scrollwork-1.webp",
+    "assets/img/products/hot-pink-western-show-shirt-with-aztec-crystal-sleeves-1.webp"
+  ],
+  "og_image": "assets/img/og-image.jpg",
+  "logo": "assets/img/logo.png"
+}
