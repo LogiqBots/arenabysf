@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "ARENA by SF \u2014 MERN storefront (MongoDB, Express, React + Vite, Node) with admin panel and SEO pre-rendering",
+  "description": "ARENA by SF — MERN storefront (MongoDB, Express, React + Vite, Node) with admin panel and SEO pre-rendering",
   "main": "server.js",
   "engines": {
     "node": ">=20"
@@ -27,7 +27,7 @@
     "helmet": "^9.0.0",
     "mongoose": "^9.13.6",
     "multer": "^2.5.0",
-    "nodemailer": "^10.6.8",
+    "nodemailer": "^10.6.11",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^7.18.8",
